@@ -1,0 +1,24 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.856);
+    color: rgb(255, 255, 255);
+    flex-direction: column;
+    padding-top: 00px;
+}
+
+#amount {
+    order: 1;
+    font-size: 50px;
+}
+#click { order: 2; }
+
+button {
+    height: 200px;
+    width: 500px;
+}
+
+#goal {
+    font-size: 100px
+}   
