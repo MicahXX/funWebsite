@@ -1,0 +1,1 @@
+This was done in 2 minutes cuz I was bored or smth
