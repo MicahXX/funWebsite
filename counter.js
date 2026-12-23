@@ -3,10 +3,12 @@ let amount = document.getElementById("amount")
 let goal = document.getElementById("goal")
 
 let amountClicked = 0;
+let startTime = performance.now();
 
 button.addEventListener("click", (event) => {
     amountClicked++;
-    amount.textContent = `Amount: ${amountClicked}`;
+    let cps = (amountClicked/((performance.now()-startTime)/1000));
+    amount.textContent = `Amount: ${amountClicked} (${cps.toPrecision(3)} CPS)`;
     if (amountClicked == 100) {
         amount.textContent = "GG YOU WON"
 
