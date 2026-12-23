@@ -10,7 +10,7 @@ button.addEventListener("click", (event) => {
     amountClicked++;
     let cps = (amountClicked/((performance.now()-startTime)/1000));
     amount.textContent = `Amount: ${amountClicked} (${cps.toPrecision(3)} CPS)`;
-    if (amountClicked == 10) {
+    if (amountClicked == 100) {
         // apply color yellow ig 
         var styleSheet = document.createElement("style")
         styleSheet.textContent = styles
