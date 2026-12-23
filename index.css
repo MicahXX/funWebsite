@@ -16,8 +16,9 @@ body {
 #click { order: 2; }
 
 button {
-    height: 100px;
-    width: 300px;
+    height: 46px;
+    width: 230px;
+    margin-top: 70px;
 }
 
 #goal {
@@ -28,7 +29,10 @@ button {
 
 #reset {
     order: 3;
-    height: 50px;
-    width: 200px;
-    margin-top: 20px;
+    height: 46px;
+    width: 230px;
+    margin-top: 16px;
+    color: rgb(7, 1, 88);
+    background-color: rgb(86, 250, 214);
+    border-radius: 10px;
 }

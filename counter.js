@@ -4,13 +4,14 @@ let goal = document.getElementById("goal")
 let reset = document.getElementById("reset")
 
 let amountClicked = 0;
-let startTime = performance.now();
+let startTime = performance.now(); // cant use performance now tbh
 
+// make the time start on first click 
 button.addEventListener("click", (event) => {
     amountClicked++;
     let cps = (amountClicked/((performance.now()-startTime)/1000));
     amount.textContent = `Amount: ${amountClicked} (${cps.toPrecision(3)} CPS)`;
-    if (amountClicked == 100) {
+    if (amountClicked == 10) {
         // apply color yellow ig 
         var styleSheet = document.createElement("style")
         styleSheet.textContent = styles
