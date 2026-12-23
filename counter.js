@@ -10,19 +10,19 @@ button.addEventListener("click", (event) => {
     let cps = (amountClicked/((performance.now()-startTime)/1000));
     amount.textContent = `Amount: ${amountClicked} (${cps.toPrecision(3)} CPS)`;
     if (amountClicked == 100) {
-        amount.textContent = "GG YOU WON"
-
-        button.hidden = true;
-        goal.hidden = true;
-
         var styleSheet = document.createElement("style")
         styleSheet.textContent = styles
         document.head.appendChild(styleSheet)
+
+        goal.textContent = "GG YOU WON"
+        amount.textContent = `CPS: ${cps.toPrecision(3)}, Time: ${((performance.now()-startTime)/1000).toPrecision(3)}s`;
+
+        button.hidden = true;
     }
 });
 
 var styles = `
     p {
-        padding-top: 300px;
+        color: yellow;
     }
 `  
